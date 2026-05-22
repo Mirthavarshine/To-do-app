@@ -44,7 +44,7 @@ class CategoryCard extends StatelessWidget {
               height: 32,
               decoration: BoxDecoration(
                 color: isSelected
-                    ? const Color.fromARGB(255, 250, 249, 249).withOpacity(0.25)
+                    ? const Color.fromARGB(255, 51, 49, 49).withOpacity(0.25)
                     : color.withOpacity(0.2),
                 borderRadius: BorderRadius.circular(10),
               ),
@@ -52,7 +52,7 @@ class CategoryCard extends StatelessWidget {
                 icon,
                 size: 18,
                 color: isSelected
-                    ? const Color.fromARGB(255, 223, 225, 227)
+                    ? const Color.fromARGB(255, 43, 44, 45)
                     : color,
               ),
             ),
@@ -65,7 +65,7 @@ class CategoryCard extends StatelessWidget {
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
                 color: isSelected
-                    ? const Color.fromARGB(255, 237, 233, 233)
+                    ? const Color.fromARGB(255, 111, 99, 99)
                     : Colors.black87,
               ),
             ),
@@ -77,8 +77,8 @@ class CategoryCard extends StatelessWidget {
               style: TextStyle(
                 fontSize: 10,
                 color: isSelected
-                    ? Colors.white.withOpacity(0.75)
-                    : Colors.grey.shade500,
+                    ? const Color.fromARGB(255, 54, 53, 53).withOpacity(0.75)
+                    : const Color.fromARGB(255, 37, 35, 35),
               ),
             ),
           ],
